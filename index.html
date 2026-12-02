@@ -1,713 +1,835 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta name="google-site-verification" content="hZAQNmRYjIQr4XIujS6fRfUN33mV9v4tg2N5ghVIBuc" />
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="google-site-verification" content="hZAQNmRYjIQr4XIujS6fRfUN33mV9v4tg2N5ghVIBuc">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>
-ホーチミンの内装工事・看板製作・工場サポート | PKS HOLDINGS
-</title>
+  <title>ホーチミンの内装工事・看板製作・工場サポート | PKS HOLDINGS</title>
 
-  <meta name="description" content="
-PKS HOLDINGSはホーチミンを拠点に、
-内装工事・看板製作・工場メンテナンスを行う会社です。
-日本品質でベトナム全域対応。
-">
-  
+  <meta name="description" content="PKS HOLDINGSはホーチミンを拠点に、内装工事・看板製作・工場メンテナンスを行う会社です。日本品質でベトナム全域対応。">
   <meta name="keywords" content="Vietnam interior construction, signage Vietnam, factory maintenance Vietnam, PKS HOLDINGS, Japanese company Vietnam support">
-
   <meta name="robots" content="index, follow">
 
   <style>
-    body { font-family: Arial; margin: 0; line-height: 1.6; }
-    header { background:#111; color:#fff; padding:20px; text-align:center; }
-    nav { text-align:center; padding:10px; }
-    button { margin:5px; padding:10px; }
-    .container { padding:20px; max-width:900px; margin:auto; }
-    .lang { display:none; }
-    .active { display:block; }
-    footer { background:#111; color:#fff; text-align:center; padding:10px; }
-    iframe { width:100%; height:300px; border:0; }
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      line-height: 1.6;
+      color: #222;
+    }
+
+    header {
+      background: #111;
+      color: #fff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      text-align: center;
+      padding: 15px;
+      background: #f5f5f5;
+    }
+
+    nav button {
+      margin: 5px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 6px;
+      background: #222;
+      color: white;
+      cursor: pointer;
+      font-size: 15px;
+    }
+
+    nav button:hover {
+      background: #555;
+    }
+
+    nav button.active-language {
+      background: #c99b00;
+      color: #111;
+    }
+
+    .container {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: #111;
+      color: #fff;
+    }
+
+    .hero img {
+      width: 100%;
+      max-width: 500px;
+      height: auto;
+      margin-bottom: 3px;
+    }
+
+    .features {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding: 25px 20px;
+    }
+
+    .feature {
+      width: 250px;
+      text-align: center;
+    }
+
+    .about-section {
+      background: #0b0b0b;
+      color: #fff;
+      padding: 80px 20px;
+    }
+
+    .about-inner {
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .about-title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .about-title h2 {
+      font-size: 48px;
+      margin: 0;
+    }
+
+    .gold {
+      color: #ffcc00;
+    }
+
+    .gold-line {
+      width: 80px;
+      height: 4px;
+      background: #ffcc00;
+      margin: 20px auto 0;
+      border-radius: 10px;
+    }
+
+    .about-intro {
+      max-width: 950px;
+      margin: auto auto 70px;
+      text-align: center;
+    }
+
+    .about-intro p {
+      font-size: 18px;
+      line-height: 2;
+      color: #ddd;
+    }
+
+    .service-cards {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: center;
+      margin-bottom: 80px;
+    }
+
+    .service-card {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 20px;
+      padding: 30px;
+      width: 260px;
+    }
+
+    .service-card h3 {
+      color: #ffcc00;
+      margin-top: 0;
+      font-size: 24px;
+    }
+
+    .service-card p {
+      color: #ccc;
+      line-height: 1.8;
+    }
+
+    .business-support {
+      background: linear-gradient(135deg,#111,#1b1b1b);
+      border-radius: 30px;
+      padding: 60px 40px;
+      border: 1px solid rgba(255,255,255,0.08);
+      text-align: center;
+    }
+
+    .business-support h3 {
+      font-size: 36px;
+      color: #ffcc00;
+      margin-top: 0;
+    }
+
+    .business-support p {
+      font-size: 18px;
+      line-height: 2;
+      color: #ddd;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    .services-section {
+      padding: 40px 20px;
+    }
+
+    .services-section h2 {
+      margin-top: 25px;
+    }
+
+    .sns {
+      display: flex;
+      gap: 25px;
+      justify-content: center;
+      align-items: center;
+      margin: 25px 0;
+      flex-wrap: wrap;
+    }
+
+    .sns a {
+      font-size: 50px;
+      text-decoration: none;
+    }
+
+    .news-section {
+      background: #f5f5f5;
+      padding: 80px 20px;
+    }
+
+    .news-inner {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .news-title {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .news-title h2 {
+      font-size: 42px;
+      margin: 0;
+      color: #111;
+    }
+
+    .article-card {
+      background: #fff;
+      border-radius: 25px;
+      overflow: hidden;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      margin-bottom: 30px;
+    }
+
+    .article-content {
+      padding: 40px;
+    }
+
+    .article-date {
+      color: #999;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .article-content h3 {
+      font-size: 30px;
+      margin-top: 0;
+      color: #111;
+      margin-bottom: 25px;
+    }
+
+    .article-content p {
+      color: #555;
+      line-height: 2;
+      font-size: 17px;
+    }
+
+    .video-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 35px;
+    }
+
+    .video-grid video {
+      width: 100%;
+      border-radius: 15px;
+      background: #000;
+    }
+
+    .map-section {
+      padding: 30px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    iframe {
+      width: 100%;
+      height: 350px;
+      border: 0;
+    }
+
+    .contact-section {
+      padding: 30px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .contact-section input,
+    .contact-section textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 6px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    .contact-section textarea {
+      height: 120px;
+    }
+
+    .contact-section button {
+      padding: 12px 25px;
+      background: #111;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 25px 10px;
+    }
+
+    footer a {
+      color: #fff;
+    }
+
+    .zalo-button {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 60px;
+      height: 60px;
+      background: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      z-index: 9999;
+      text-decoration: none;
+      overflow: hidden;
+    }
+
+    .zalo-button img {
+      width: 32px;
+      height: 32px;
+    }
+
+    @media (max-width: 600px) {
+      .about-title h2 {
+        font-size: 36px;
+      }
+
+      .news-title h2 {
+        font-size: 32px;
+      }
+
+      .article-content {
+        padding: 25px;
+      }
+
+      .article-content h3 {
+        font-size: 24px;
+      }
+
+      .business-support {
+        padding: 40px 20px;
+      }
+
+      .business-support h3 {
+        font-size: 28px;
+      }
+    }
   </style>
+
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
-<a href="https://zalo.me/0909730097" target="_blank" style="
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  width: 60px;
-  height: 60px;
-  background: #0084ff;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-  z-index: 9999;
-  text-decoration: none;
-">
 
-  <svg width="30" height="30" viewBox="0 0 24 24" fill="none">
-    <circle cx="12" cy="12" r="11" fill="white"/>
-    <path d="M7 8h10M7 12h8M7 16h6" stroke="#0084ff" stroke-width="2" stroke-linecap="round"/>
-  </svg>
-
-</a>
 <body>
- <section style="
-  text-align:center;
-  padding:60px 20px;
-  background:#111;
-  color:#fff;
-">
-<img src="PKS.png" alt="PKS HOLDINGS" style="
-  width:100%;
-  max-width:500px;
-  height:auto;
-  margin-bottom:3px;
-">
-    <p style="font-size:18px; color:#ddd;">
-    Interior Construction / Signage / Factory Support in Vietnam
-  </p>
-<p>
-ホーチミンの日系企業向け内装工事・看板製作・工場サポート
-</p>
-  <p style="margin-top:10px; font-size:16px; color:#bbb;">
-    Japanese Quality × Vietnam Local Support
-  </p>
 
+<!-- HERO -->
+<section class="hero">
+  <img src="PKS.png" alt="PKS HOLDINGS">
+
+  <p data-i18n="hero1">ホーチミンの日系企業向け内装工事・看板製作・工場サポート</p>
+
+  <p data-i18n="hero2">日本品質 × ベトナム現地サポート</p>
 </section>
-    <section style="display:flex; justify-content:center; gap:20px; flex-wrap:wrap; padding:20px;">
 
-  <div style="width:250px; text-align:center;">
+<!-- FEATURES -->
+<section class="features">
+  <div class="feature">
     <h3>Japanese Quality</h3>
-    <p>日本品質の施工管理</p>
+    <p data-i18n="feature1">日本品質の施工管理</p>
   </div>
 
-  <div style="width:250px; text-align:center;">
+  <div class="feature">
     <h3>Fast Response</h3>
-    <p>迅速な対応・見積</p>
+    <p data-i18n="feature2">迅速な対応・お見積り</p>
   </div>
 
-  <div style="width:250px; text-align:center;">
+  <div class="feature">
     <h3>Vietnam Base</h3>
-    <p>ベトナム全域対応</p>
+    <p data-i18n="feature3">ベトナム全域対応</p>
   </div>
-
 </section>
+
 <header>
   <h1>PKS HOLDINGS</h1>
   <p>Interior / Signage / Factory Support in Vietnam</p>
 </header>
 
+<!-- LANGUAGE BUTTONS -->
 <nav>
-  <button onclick="setLang('jp')">日本語</button>
-  <button onclick="setLang('en')">English</button>
-  <button onclick="setLang('vn')">Tiếng Việt</button>
+  <button type="button" onclick="setLang('jp')" id="btn-jp" class="active-language">日本語</button>
+  <button type="button" onclick="setLang('en')" id="btn-en">English</button>
+  <button type="button" onclick="setLang('vn')" id="btn-vn">Tiếng Việt</button>
 </nav>
 
-<div class="container">
+<!-- ABOUT US -->
+<section class="about-section">
+  <div class="about-inner">
 
-  <!-- JP -->
-  <div id="jp" class="lang active">
-    <h2>会社概要</h2>
-   <section style="
-  background:#0b0b0b;
-  color:#fff;
-  padding:80px 20px;
-">
-
-  <div style="
-    max-width:1200px;
-    margin:auto;
-  ">
-
-    <!-- TITLE -->
-    <div style="text-align:center; margin-bottom:60px;">
-
-      <p style="
-        color:#ffcc00;
-        letter-spacing:3px;
-        font-size:14px;
-        margin-bottom:10px;
-      ">
-        PKS HOLDINGS
-      </p>
-
-      <h2 style="
-        font-size:48px;
-        margin:0;
-        font-weight:bold;
-      ">
-        ABOUT US
-      </h2>
-
-      <div style="
-        width:80px;
-        height:4px;
-        background:#ffcc00;
-        margin:20px auto 0;
-        border-radius:10px;
-      "></div>
-
+    <div class="about-title">
+      <p class="gold">PKS HOLDINGS</p>
+      <h2>ABOUT US</h2>
+      <div class="gold-line"></div>
     </div>
 
-    <!-- INTRO -->
-    <div style="
-      max-width:950px;
-      margin:auto;
-      text-align:center;
-      margin-bottom:70px;
-    ">
-
-      <p style="
-        font-size:20px;
-        line-height:2;
-        color:#ddd;
-      ">
-        PKS HOLDINGSは、ベトナム・ホーチミンを拠点に、
-        レストラン・オフィス・工場などの
-        内装工事・設備工事・メンテナンスを行う総合サポート企業です。
+    <div class="about-intro">
+      <p data-i18n="about1">
+        PKS HOLDINGSは、ベトナム・ホーチミンを拠点に、レストラン・オフィス・工場などの内装工事・設備工事・メンテナンスを行う総合サポート企業です。
       </p>
-
-      <p style="
-        font-size:18px;
-        line-height:2;
-        color:#aaa;
-      ">
-        日本品質の施工管理と、
-        ベトナム現地対応力を活かし、
-        お客様の事業をスピーディかつ柔軟にサポートします。
+      <p data-i18n="about2">
+        日本品質の施工管理とベトナム現地対応力を活かし、お客様の事業をスピーディかつ柔軟にサポートします。
       </p>
-
     </div>
 
-    <!-- SERVICES -->
-    <div style="
-      display:flex;
-      flex-wrap:wrap;
-      gap:25px;
-      justify-content:center;
-      margin-bottom:80px;
-    ">
+    <div class="service-cards">
 
-      <!-- CARD -->
-      <div style="
-        background:rgba(255,255,255,0.05);
-        border:1px solid rgba(255,255,255,0.08);
-        border-radius:20px;
-        padding:35px;
-        width:260px;
-        backdrop-filter:blur(10px);
-        transition:0.3s;
-      ">
-
-        <h3 style="
-          color:#ffcc00;
-          margin-top:0;
-          font-size:24px;
-        ">
-          Interior
-        </h3>
-
-        <p style="color:#ccc; line-height:1.8;">
-          レストラン・オフィス・工場などの
-          内装施工・修繕工事・塗装工事
-        </p>
-
+      <div class="service-card">
+        <h3>Interior</h3>
+        <p data-i18n="card1">レストラン・オフィス・工場などの内装施工・修繕工事・塗装工事</p>
       </div>
 
-      <!-- CARD -->
-      <div style="
-        background:rgba(255,255,255,0.05);
-        border:1px solid rgba(255,255,255,0.08);
-        border-radius:20px;
-        padding:35px;
-        width:260px;
-        backdrop-filter:blur(10px);
-      ">
-
-        <h3 style="
-          color:#ffcc00;
-          margin-top:0;
-          font-size:24px;
-        ">
-          Maintenance
-        </h3>
-
-        <p style="color:#ccc; line-height:1.8;">
-          電気工事・水道工事・
-          各種メンテナンス対応
-        </p>
-
+      <div class="service-card">
+        <h3>Maintenance</h3>
+        <p data-i18n="card2">電気工事・水道工事・各種メンテナンス対応</p>
       </div>
 
-      <!-- CARD -->
-      <div style="
-        background:rgba(255,255,255,0.05);
-        border:1px solid rgba(255,255,255,0.08);
-        border-radius:20px;
-        padding:35px;
-        width:260px;
-        backdrop-filter:blur(10px);
-      ">
-
-        <h3 style="
-          color:#ffcc00;
-          margin-top:0;
-          font-size:24px;
-        ">
-          Air Conditioning
-        </h3>
-
-        <p style="color:#ccc; line-height:1.8;">
-          エアコン販売・設置・修理・
-          配管工事まで対応
-        </p>
-
+      <div class="service-card">
+        <h3>Air Conditioning</h3>
+        <p data-i18n="card3">エアコン販売・設置・修理・配管工事まで対応</p>
       </div>
 
-      <!-- CARD -->
-      <div style="
-        background:rgba(255,255,255,0.05);
-        border:1px solid rgba(255,255,255,0.08);
-        border-radius:20px;
-        padding:35px;
-        width:260px;
-        backdrop-filter:blur(10px);
-      ">
-
-        <h3 style="
-          color:#ffcc00;
-          margin-top:0;
-          font-size:24px;
-        ">
-          Kitchen Equipment
-        </h3>
-
-        <p style="color:#ccc; line-height:1.8;">
-          業務用厨房機器の販売・
-          修理・メンテナンス
-        </p>
-
+      <div class="service-card">
+        <h3>Kitchen Equipment</h3>
+        <p data-i18n="card4">業務用厨房機器の販売・修理・メンテナンス</p>
       </div>
 
     </div>
 
-    <!-- BUSINESS SUPPORT -->
-    <div style="
-      background:linear-gradient(135deg,#111,#1b1b1b);
-      border-radius:30px;
-      padding:60px 40px;
-      border:1px solid rgba(255,255,255,0.08);
-    ">
-
-      <h3 style="
-        font-size:36px;
-        color:#ffcc00;
-        margin-top:0;
-        margin-bottom:30px;
-        text-align:center;
-      ">
-        BUSINESS SUPPORT
-      </h3>
-
-      <p style="
-        font-size:18px;
-        line-height:2;
-        color:#ddd;
-        text-align:center;
-        max-width:900px;
-        margin:auto;
-      ">
-        PKS HOLDINGSでは、
-        日本とベトナムを繋ぐビジネスサポート事業にも力を入れています。
-        ベトナムに駐在員を置いていない日系企業様への現場サポート、
-        新規進出企業へのコンサルティング、
-        ベトナム企業と日系企業のビジネスマッチングなど、
-        「日本とベトナムの架け橋」として幅広く対応しています。
+    <div class="business-support">
+      <h3>BUSINESS SUPPORT</h3>
+      <p data-i18n="business">
+        PKS HOLDINGSでは、日本とベトナムを繋ぐビジネスサポート事業にも力を入れています。ベトナムに駐在員を置いていない日系企業様への現場サポート、新規進出企業へのコンサルティング、ベトナム企業と日系企業のビジネスマッチングなど、「日本とベトナムの架け橋」として幅広く対応しています。
       </p>
-
     </div>
 
   </div>
 </section>
 
-    <h2>サービス</h2>
-    <h2>Services / サービス内容</h2>
+<!-- SERVICES -->
+<div class="container services-section">
 
-<h3>Interior Construction（内装工事）</h3>
-<p>オフィス・店舗・飲食店の内装設計・施工を行います。日本品質の施工管理に対応。</p>
+  <h2 data-i18n="servicesTitle">サービス内容</h2>
 
-<h3>Signage Production（看板製作）</h3>
-<p>店舗看板、LED看板、ブランドサインなどデザインから製作・設置まで対応します。</p>
+  <h3>Interior Construction</h3>
+  <p data-i18n="service1">オフィス・店舗・飲食店の内装設計・施工を行います。日本品質の施工管理に対応。</p>
 
-<h3>Factory Maintenance（工場設備サポート）</h3>
-<p>工場設備の修理・メンテナンス・改善工事をサポートします。</p>
+  <h3>Signage Production</h3>
+  <p data-i18n="service2">店舗看板、LED看板、ブランドサインなどデザインから製作・設置まで対応します。</p>
 
-<h3>Business Support（ビジネスサポート）</h3>
-<p>ベトナム進出企業向けに現地サポート、調整業務、コンサルティングを行います。</p>
+  <h3>Factory Maintenance</h3>
+  <p data-i18n="service3">工場設備の修理・メンテナンス・改善工事をサポートします。</p>
 
-<h3>Japan–Vietnam Support（日本企業サポート）</h3>
-<p>日本企業とベトナム現地の橋渡しを行い、スムーズなプロジェクト進行を支援します。</p>
+  <h3>Business Support</h3>
+  <p data-i18n="service4">ベトナム進出企業向けに現地サポート、調整業務、コンサルティングを行います。</p>
 
-    <h2>お問い合わせ</h2>
-    <h2>Follow Us / SNS</h2>
+  <h3>Japan–Vietnam Support</h3>
+  <p data-i18n="service5">日本企業とベトナム現地の橋渡しを行い、スムーズなプロジェクト進行を支援します。</p>
 
+  <h2 data-i18n="snsTitle">Follow Us / SNS</h2>
 
-<div style="
-  display:flex;
-  gap:25px;
-  justify-content:center;
-  align-items:center;
-  margin-top:15px;
-  margin-bottom:10px;
-">
+  <div class="sns">
+    <a href="https://www.facebook.com/share/186F5DsFD9/" target="_blank" rel="noopener" style="color:#1877f2;">
+      <i class="fab fa-facebook"></i>
+    </a>
 
-  <!-- Facebook -->
-  <a href="https://www.facebook.com/share/186F5DsFD9/" target="_blank" style="font-size:50px; color:#1877f2;">
-    <i class="fab fa-facebook"></i>
-  </a>
+    <a href="https://www.instagram.com/pks.holdings?igsh=c216MnJvbDBrYXc3" target="_blank" rel="noopener" style="color:#e4405f;">
+      <i class="fab fa-instagram"></i>
+    </a>
 
-  <!-- Instagram -->
-  <a href="https://www.instagram.com/pks.holdings?igsh=c216MnJvbDBrYXc3" target="_blank" style="font-size:50px; color:#e4405f;">
-    <i class="fab fa-instagram"></i>
-  </a>
+    <a href="https://www.tiktok.com/@pks_holdings?_r=1&_t=ZS-96PCM0GvFH2" target="_blank" rel="noopener" style="color:#000;">
+      <i class="fab fa-tiktok"></i>
+    </a>
 
-  <!-- TikTok -->
-  <a href="https://www.tiktok.com/@pks_holdings?_r=1&_t=ZS-96PCM0GvFH2" target="_blank" style="font-size:50px; color:#000;">
-    <i class="fab fa-tiktok"></i>
-  </a>
-
-  <!-- Zalo -->
-  <a href="https://zalo.me/0909730097" target="_blank" style="
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    width:50px;
-    height:50px;
-  ">
-    <img src="/zalo.png" style="width:50px;height:50px;">
-  </a>
-
-</div>
-
-  </div>
-
-  <!-- EN -->
-  <div id="en" class="lang">
-    <h2>About Us</h2>
-    <p>PKS HOLDINGS provides interior construction, signage, factory support and consulting in Vietnam.</p>
-
-    <h2>Services</h2>
-    <ul>
-      <li>Interior Construction</li>
-      <li>Signage Production</li>
-      <li>Factory Support</li>
-      <li>Business Consulting</li>
-    </ul>
-
-    <h2>Contact</h2>
-  </div>
-
-  <!-- VN -->
-  <div id="vn" class="lang">
-    <h2>Giới thiệu</h2>
-    <p>PKS HOLDINGS chuyên thi công nội thất, bảng hiệu, hỗ trợ nhà máy và tư vấn kinh doanh.</p>
-
-    <h2>Dịch vụ</h2>
-    <ul>
-      <li>Thi công nội thất</li>
-      <li>Làm bảng hiệu</li>
-      <li>Bảo trì nhà máy</li>
-      <li>Tư vấn kinh doanh</li>
-    </ul>
-
-    <h2>Liên hệ</h2>
-  </div>
-<section style="
-  background:#f5f5f5;
-  padding:80px 20px;
-">
-
-  <div style="
-    max-width:1000px;
-    margin:auto;
-  ">
-
-<!-- TITLE -->
-<div style="text-align:center; margin-bottom:50px;">
-
-  <p style="
-    color:#999;
-    letter-spacing:3px;
-    font-size:14px;
-    margin-bottom:10px;
-  ">
-    NEWS & REPORT
-  </p>
-
-  <h2 style="
-    font-size:42px;
-    margin:0;
-    color:#111;
-  ">
-    お知らせ・活動報告
-  </h2>
-
-</div>
-
-<!-- ARTICLE CARD -->
-<div style="
-  background:#fff;
-  border-radius:25px;
-  overflow:hidden;
-  box-shadow:0 10px 30px rgba(0,0,0,0.08);
-">
-
-  <!-- IMAGE -->
-  <img src="20260514_184744.jpg" alt="SACA 35周年イベント" style="
-    width:100%;
-    height:auto;
-    display:block;
-  ">
-
-  <!-- CONTENT -->
-  <div style="padding:40px;">
-
-    <p style="
-      color:#999;
-      font-size:14px;
-      margin-bottom:15px;
-    ">
-      2026.05.14
-    </p>
-
-    <h3 style="
-      font-size:32px;
-      margin-top:0;
-      color:#111;
-      margin-bottom:25px;
-    ">
-      SACA 35周年記念イベントへ参加いたしました
-    </h3>
-
-    <p style="
-      color:#555;
-      line-height:2;
-      font-size:17px;
-    ">
-      PKS HOLDINGSは、2026年5月14日に開催された
-      「SACA 35周年記念イベント」へ参加いたしました。
-
-      本イベントには、
-      建設・建材・内装・家具業界を中心に、
-      多くの企業・関係者が参加され、
-      業界交流や新たなビジネスマッチングが行われました。
-
-      イベントテーマである
-      「価値をつなぎ、未来を創造する」の通り、
-      ベトナム市場の成長性と、
-      企業同士の強いネットワークを感じる貴重な機会となりました。
-
-      PKS HOLDINGSでは、
-      日本とベトナムをつなぐ企業として、
-      今後も内装工事・設備工事・ビジネスサポートを通じ、
-      両国企業の発展に貢献してまいります。
-    </p>
-
+    <a href="https://zalo.me/0909730097" target="_blank" rel="noopener">
+      <img src="/zalo.png" alt="Zalo" style="width:50px;height:50px;">
+    </a>
   </div>
 
 </div>
-<!-- VIBE 2026 ARTICLE -->
-<div style="
-  background:#fff;
-  border-radius:25px;
-  overflow:hidden;
-  box-shadow:0 10px 30px rgba(0,0,0,0.08);
-  margin-top:30px;
-">
 
-  <div style="padding:40px;">
+<!-- NEWS & REPORT -->
+<section class="news-section">
+  <div class="news-inner">
 
-    <p style="
-      color:#999;
-      font-size:14px;
-      margin-bottom:15px;
-    ">
-      2026.09.30 – 2026.10.03
-    </p>
+    <div class="news-title">
+      <p style="color:#999;letter-spacing:3px;">NEWS & REPORT</p>
+      <h2 data-i18n="newsTitle">お知らせ・活動報告</h2>
+    </div>
 
-    <h3 style="
-      font-size:32px;
-      margin-top:0;
-      color:#111;
-      margin-bottom:25px;
-    ">
-      VIBE 2026 日本企業の出展サポートを行いました
-    </h3>
+    <!-- SACA -->
+    <article class="article-card">
 
-    <p style="
-      color:#555;
-      line-height:2;
-      font-size:17px;
-    ">
-      PKS HOLDINGSは、2026年9月30日から10月3日まで、
-      ホーチミン市のSECCで開催された展示会
-      「VIBE 2026」において、日本企業の出展サポートを行いました。
+      <img src="20260514_184744.jpg" alt="SACA 35周年イベント" style="width:100%;height:auto;display:block;">
 
-      ベトナム現地での調整や出展企業へのサポートを通じて、
-      日本企業とベトナム市場をつなぐ活動に取り組みました。
+      <div class="article-content">
 
-      PKS HOLDINGSは今後も、日本企業のベトナムでの事業展開や
-      現地活動をサポートしてまいります。
-    </p>
-<!-- VIBE 2026 VIDEOS -->
-<div style="
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-  gap:20px;
-  margin-top:35px;
-">
+        <p class="article-date">2026.05.14</p>
 
-  <video controls playsinline preload="metadata" style="width:100%; border-radius:15px;">
-    <source src="./VIBE2026%E2%91%A0.mp4" type="video/mp4">
-  </video>
+        <h3 data-i18n="sacaTitle">SACA 35周年記念イベントへ参加いたしました</h3>
 
-  <video controls playsinline preload="metadata" style="width:100%; border-radius:15px;">
-    <source src="./VIBE2026%E2%91%A1.mp4" type="video/mp4">
-  </video>
+        <p data-i18n="sacaText">
+          PKS HOLDINGSは、2026年5月14日に開催された「SACA 35周年記念イベント」へ参加いたしました。本イベントには、建設・建材・内装・家具業界を中心に、多くの企業・関係者が参加され、業界交流や新たなビジネスマッチングが行われました。PKS HOLDINGSでは、今後も日本とベトナムをつなぐ企業として、両国企業の発展に貢献してまいります。
+        </p>
 
-  <video controls playsinline preload="metadata" style="width:100%; border-radius:15px;">
-    <source src="./VIBE2026%E2%91%A2.mp4" type="video/mp4">
-  </video>
+      </div>
+    </article>
 
-  <video controls playsinline preload="metadata" style="width:100%; border-radius:15px;">
-    <source src="./VIBE2026%E2%91%A3.mp4" type="video/mp4">
-  </video>
+    <!-- VIBE 2026 -->
+    <article class="article-card">
 
-</div>
+      <div class="article-content">
+
+        <p class="article-date">2026.09.30 – 2026.10.03</p>
+
+        <h3 data-i18n="vibeTitle">VIBE 2026 日本企業の出展サポートを行いました</h3>
+
+        <p data-i18n="vibeText">
+          PKS HOLDINGSは、2026年9月30日から10月3日まで、ホーチミン市のSECCで開催された展示会「VIBE 2026」において、日本企業の出展サポートを行いました。ベトナム現地での調整や出展企業へのサポートを通じて、日本企業とベトナム市場をつなぐ活動に取り組みました。PKS HOLDINGSは今後も、日本企業のベトナムでの事業展開や現地活動をサポートしてまいります。
+        </p>
+
+        <!-- VIBE VIDEOS -->
+        <div class="video-grid">
+
+          <video controls playsinline preload="metadata">
+            <source src="./VIBE2026%E2%91%A0.mp4" type="video/mp4">
+          </video>
+
+          <video controls playsinline preload="metadata">
+            <source src="./VIBE2026%E2%91%A1.mp4" type="video/mp4">
+          </video>
+
+          <video controls playsinline preload="metadata">
+            <source src="./VIBE2026%E2%91%A2.mp4" type="video/mp4">
+          </video>
+
+          <video controls playsinline preload="metadata">
+            <source src="./VIBE2026%E2%91%A3.mp4" type="video/mp4">
+          </video>
+
+        </div>
+
+      </div>
+    </article>
+
   </div>
+</section>
 
-</div>
-  </div>
+<!-- GOOGLE MAP -->
+<section class="map-section">
+  <h2 data-i18n="mapTitle">Google Map</h2>
+
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.297538095303!2d106.7086752!3d10.788508300000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f4cd52c0001%3A0x85c6d97721541df0!2sPKS%20holdings!5e0!3m2!1sja!2s!4v1779012082536!5m2!1sja!2s"
+    allowfullscreen
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</section>
+
+<!-- CONTACT FORM -->
+<section class="contact-section">
+
+  <h2 data-i18n="contactTitle">お問い合わせ</h2>
+
+  <form action="https://formspree.io/f/mwvzeqad" method="POST">
+
+    <input
+      type="text"
+      name="name"
+      id="contact-name"
+      placeholder="お名前"
+      required>
+
+    <input
+      type="email"
+      name="email"
+      id="contact-email"
+      placeholder="メールアドレス"
+      required>
+
+    <textarea
+      name="message"
+      id="contact-message"
+      placeholder="お問い合わせ内容"
+      required></textarea>
+
+    <button type="submit" id="contact-submit">送信</button>
+
+  </form>
 
 </section>
 
-  <h2>Google Map</h2>
-  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.297538095303!2d106.7086752!3d10.788508300000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752f4cd52c0001%3A0x85c6d97721541df0!2sPKS%20holdings!5e0!3m2!1sja!2s!4v1779012082536!5m2!1sja!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-
-  <h2>Contact Form</h2>
-
-<form action="https://formspree.io/f/mwvzeqad" method="POST">
-
-  <input 
-    type="text" 
-    name="name"
-    placeholder="Name"
-    required
-    style="width:100%;padding:10px;margin:5px 0;"
-  >
-
-  <input 
-    type="email" 
-    name="email"
-    placeholder="Email"
-    required
-    style="width:100%;padding:10px;margin:5px 0;"
-  >
-
-  <textarea 
-    name="message"
-    placeholder="Message"
-    required
-    style="width:100%;padding:10px;margin:5px 0;height:120px;"
-  ></textarea>
-
-  <button 
-    type="submit"
-    style="padding:10px 20px;"
-  >
-    Send
-  </button>
-
-</form>
-
-</div>
-<div style="
-  display:flex;
-  gap:25px;
-  justify-content:center;
-  align-items:center;
-  margin-top:30px;
-  margin-bottom:20px;
-">
-
- 
-
-</div>
+<!-- FOOTER -->
 <footer>
+
   <p><strong>PKS HOLDINGS</strong></p>
 
+  <p>Interior Construction / Signage / Factory Support in Vietnam</p>
+
+  <p data-i18n="address">住所：2C12 Trường Sa, Thạnh Mỹ Tây, Hồ Chí Minh, Vietnam</p>
+
+  <p data-i18n="person">担当者：Tadashi Shimaguchi</p>
+
   <p>
-    Interior Construction / Signage / Factory Support in Vietnam
+    TEL:
+    <a href="tel:+84707915488">+84 707 915 488</a>
   </p>
 
   <p>
-    Address: 2c12 Trường Sa, Thạnh Mỹ Tây, Hồ Chí Minh, Vietnam
+    Email:
+    <a href="mailto:smgc.pks.h@gmail.com?subject=Inquiry%20from%20PKS%20HOLDINGS%20Website">
+      smgc.pks.h@gmail.com
+    </a>
   </p>
 
-  <p>
-    Person in Charge: Tadashi Shimaguchi
-  </p>
+  <p>MST: 0316711592</p>
 
- <p>
-  TEL:
-  <a href="tel:+84707915488">
-    +84 707 915 488
-  </a>
-</p>
+  <p>© 2026 PKS HOLDINGS. All Rights Reserved.</p>
 
- <p>
-  Email:
-  <a href="mailto:smgc.pks.h@gmail.com?subject=Inquiry from PKS HOLDINGS Website">
-    smgc.pks.h@gmail.com
-  </a>
-</p>
-
-  <p>
-    MST: 0316711592
-  </p>
-
-  <p>
-    © 2026 PKS HOLDINGS. All Rights Reserved.
-  </p>
 </footer>
 
-<script>
-function setLang(lang){
-  document.querySelectorAll('.lang').forEach(el => el.classList.remove('active'));
-  document.getElementById(lang).classList.add('active');
-}
-</script>
-<a href="https://zalo.me/0909730097" target="_blank" style="
-  position: fixed;
-  bottom: 20px;
-  right: 20px;
-  width: 60px;
-  height: 60px;
-  background: white;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
-  z-index: 9999;
-  text-decoration: none;
-  overflow: hidden;
-">
-  <img src="/zalo.png" style="width:32px;height:32px;">
+<!-- ZALO FLOATING BUTTON -->
+<a href="https://zalo.me/0909730097" target="_blank" rel="noopener" class="zalo-button">
+  <img src="/zalo.png" alt="Zalo">
 </a>
+
+<script>
+const translations = {
+
+  jp: {
+    hero1: "ホーチミンの日系企業向け内装工事・看板製作・工場サポート",
+    hero2: "日本品質 × ベトナム現地サポート",
+    feature1: "日本品質の施工管理",
+    feature2: "迅速な対応・お見積り",
+    feature3: "ベトナム全域対応",
+
+    about1: "PKS HOLDINGSは、ベトナム・ホーチミンを拠点に、レストラン・オフィス・工場などの内装工事・設備工事・メンテナンスを行う総合サポート企業です。",
+    about2: "日本品質の施工管理とベトナム現地対応力を活かし、お客様の事業をスピーディかつ柔軟にサポートします。",
+
+    card1: "レストラン・オフィス・工場などの内装施工・修繕工事・塗装工事",
+    card2: "電気工事・水道工事・各種メンテナンス対応",
+    card3: "エアコン販売・設置・修理・配管工事まで対応",
+    card4: "業務用厨房機器の販売・修理・メンテナンス",
+
+    business: "PKS HOLDINGSでは、日本とベトナムを繋ぐビジネスサポート事業にも力を入れています。ベトナムに駐在員を置いていない日系企業様への現場サポート、新規進出企業へのコンサルティング、ベトナム企業と日系企業のビジネスマッチングなど、「日本とベトナムの架け橋」として幅広く対応しています。",
+
+    servicesTitle: "サービス内容",
+    service1: "オフィス・店舗・飲食店の内装設計・施工を行います。日本品質の施工管理に対応。",
+    service2: "店舗看板、LED看板、ブランドサインなどデザインから製作・設置まで対応します。",
+    service3: "工場設備の修理・メンテナンス・改善工事をサポートします。",
+    service4: "ベトナム進出企業向けに現地サポート、調整業務、コンサルティングを行います。",
+    service5: "日本企業とベトナム現地の橋渡しを行い、スムーズなプロジェクト進行を支援します。",
+    snsTitle: "SNS・公式アカウント",
+
+    newsTitle: "お知らせ・活動報告",
+    sacaTitle: "SACA 35周年記念イベントへ参加いたしました",
+    sacaText: "PKS HOLDINGSは、2026年5月14日に開催された「SACA 35周年記念イベント」へ参加いたしました。本イベントには、建設・建材・内装・家具業界を中心に、多くの企業・関係者が参加され、業界交流や新たなビジネスマッチングが行われました。PKS HOLDINGSでは、今後も日本とベトナムをつなぐ企業として、両国企業の発展に貢献してまいります。",
+
+    vibeTitle: "VIBE 2026 日本企業の出展サポートを行いました",
+    vibeText: "PKS HOLDINGSは、2026年9月30日から10月3日まで、ホーチミン市のSECCで開催された展示会「VIBE 2026」において、日本企業の出展サポートを行いました。ベトナム現地での調整や出展企業へのサポートを通じて、日本企業とベトナム市場をつなぐ活動に取り組みました。PKS HOLDINGSは今後も、日本企業のベトナムでの事業展開や現地活動をサポートしてまいります。",
+
+    mapTitle: "Google Map",
+    contactTitle: "お問い合わせ",
+    address: "住所：2C12 Trường Sa, Thạnh Mỹ Tây, Hồ Chí Minh, Vietnam",
+    person: "担当者：Tadashi Shimaguchi",
+
+    namePlaceholder: "お名前",
+    emailPlaceholder: "メールアドレス",
+    messagePlaceholder: "お問い合わせ内容",
+    submit: "送信"
+  },
+
+  en: {
+    hero1: "Interior Construction, Signage and Factory Support for Japanese and International Businesses in Ho Chi Minh City",
+    hero2: "Japanese Quality × Local Support in Vietnam",
+    feature1: "Japanese-Quality Project Management",
+    feature2: "Fast Response and Quotations",
+    feature3: "Nationwide Support Across Vietnam",
+
+    about1: "PKS HOLDINGS is based in Ho Chi Minh City, Vietnam, providing comprehensive interior construction, facility work and maintenance services for restaurants, offices and factories.",
+    about2: "Combining Japanese-quality project management with strong local capabilities in Vietnam, we support our clients' businesses quickly and flexibly.",
+
+    card1: "Interior construction, renovation and painting for restaurants, offices and factories.",
+    card2: "Electrical work, plumbing and various maintenance services.",
+    card3: "Air conditioner sales, installation, repair and piping work.",
+    card4: "Sales, repair and maintenance of commercial kitchen equipment.",
+
+    business: "PKS HOLDINGS also provides business support connecting Japan and Vietnam. Our services include on-site support for Japanese companies without local staff, consulting for companies entering the Vietnamese market, and business matching between Japanese and Vietnamese companies. We serve as a bridge between Japan and Vietnam.",
+
+    servicesTitle: "Our Services",
+    service1: "Interior design and construction for offices, shops and restaurants, with Japanese-quality project management.",
+    service2: "Design, production and installation of shop signs, LED signs and brand signage.",
+    service3: "Repair, maintenance and improvement work for factory facilities.",
+    service4: "Local support, coordination and consulting for companies entering Vietnam.",
+    service5: "We connect Japanese companies with local partners in Vietnam and support smooth project execution.",
+    snsTitle: "Follow Us / Social Media",
+
+    newsTitle: "News & Activities",
+    sacaTitle: "Participated in the SACA 35th Anniversary Event",
+    sacaText: "PKS HOLDINGS participated in the SACA 35th Anniversary Event held on May 14, 2026. Many companies and industry professionals from the construction, building materials, interior and furniture sectors attended, creating opportunities for networking and business matching. We will continue contributing to stronger business relationships between Japan and Vietnam.",
+
+    vibeTitle: "Supported Japanese Exhibitors at VIBE 2026",
+    vibeText: "PKS HOLDINGS supported Japanese companies exhibiting at VIBE 2026, held at SECC in Ho Chi Minh City from September 30 to October 3, 2026. Through local coordination and on-site support for exhibitors, we helped connect Japanese companies with the Vietnamese market. We will continue supporting Japanese companies in their business development and activities in Vietnam.",
+
+    mapTitle: "Our Location",
+    contactTitle: "Contact Us",
+    address: "Address: 2C12 Truong Sa, Thanh My Tay, Ho Chi Minh City, Vietnam",
+    person: "Person in Charge: Tadashi Shimaguchi",
+
+    namePlaceholder: "Your Name",
+    emailPlaceholder: "Email Address",
+    messagePlaceholder: "Your Message",
+    submit: "Send"
+  },
+
+  vn: {
+    hero1: "Thi công nội thất, bảng hiệu và hỗ trợ nhà máy cho doanh nghiệp Nhật Bản tại TP. Hồ Chí Minh",
+    hero2: "Chất lượng Nhật Bản × Hỗ trợ tại địa phương Việt Nam",
+    feature1: "Quản lý thi công theo tiêu chuẩn Nhật Bản",
+    feature2: "Phản hồi nhanh chóng và báo giá",
+    feature3: "Hỗ trợ trên toàn Việt Nam",
+
+    about1: "PKS HOLDINGS có trụ sở tại TP. Hồ Chí Minh, Việt Nam, chuyên cung cấp dịch vụ thi công nội thất, thi công hệ thống kỹ thuật và bảo trì cho nhà hàng, văn phòng và nhà máy.",
+    about2: "Kết hợp quy trình quản lý thi công theo tiêu chuẩn Nhật Bản với năng lực hỗ trợ tại địa phương, chúng tôi phục vụ khách hàng nhanh chóng và linh hoạt.",
+
+    card1: "Thi công nội thất, sửa chữa và sơn cho nhà hàng, văn phòng và nhà máy.",
+    card2: "Thi công điện, nước và các dịch vụ bảo trì.",
+    card3: "Bán, lắp đặt, sửa chữa máy lạnh và thi công đường ống.",
+    card4: "Kinh doanh, sửa chữa và bảo trì thiết bị bếp công nghiệp.",
+
+    business: "PKS HOLDINGS chú trọng phát triển dịch vụ hỗ trợ kinh doanh kết nối Nhật Bản và Việt Nam. Chúng tôi cung cấp hỗ trợ tại hiện trường cho các doanh nghiệp Nhật Bản chưa có nhân sự thường trú tại Việt Nam, tư vấn cho doanh nghiệp mới gia nhập thị trường và kết nối kinh doanh giữa doanh nghiệp Nhật Bản và Việt Nam. Chúng tôi mong muốn trở thành cầu nối giữa hai quốc gia.",
+
+    servicesTitle: "Dịch vụ",
+    service1: "Thiết kế và thi công nội thất văn phòng, cửa hàng và nhà hàng với quy trình quản lý theo tiêu chuẩn Nhật Bản.",
+    service2: "Thiết kế, sản xuất và lắp đặt bảng hiệu cửa hàng, bảng hiệu LED và biển hiệu thương hiệu.",
+    service3: "Hỗ trợ sửa chữa, bảo trì và cải thiện thiết bị nhà máy.",
+    service4: "Hỗ trợ tại địa phương, điều phối công việc và tư vấn cho doanh nghiệp đầu tư vào Việt Nam.",
+    service5: "Kết nối doanh nghiệp Nhật Bản với đối tác tại Việt Nam và hỗ trợ triển khai dự án thuận lợi.",
+    snsTitle: "Theo dõi chúng tôi / Mạng xã hội",
+
+    newsTitle: "Tin tức và Hoạt động",
+    sacaTitle: "Tham dự sự kiện kỷ niệm 35 năm thành lập SACA",
+    sacaText: "PKS HOLDINGS đã tham dự sự kiện kỷ niệm 35 năm thành lập SACA vào ngày 14/05/2026. Sự kiện có sự tham gia của nhiều doanh nghiệp và đại diện trong các lĩnh vực xây dựng, vật liệu xây dựng, nội thất và đồ gỗ, tạo cơ hội giao lưu và kết nối kinh doanh. Chúng tôi sẽ tiếp tục đóng góp vào sự phát triển hợp tác giữa doanh nghiệp Nhật Bản và Việt Nam.",
+
+    vibeTitle: "Hỗ trợ các doanh nghiệp Nhật Bản tham gia triển lãm VIBE 2026",
+    vibeText: "PKS HOLDINGS đã hỗ trợ các doanh nghiệp Nhật Bản tham gia triển lãm VIBE 2026, diễn ra tại SECC, TP. Hồ Chí Minh từ ngày 30/09 đến 03/10/2026. Thông qua việc điều phối tại địa phương và hỗ trợ các đơn vị triển lãm, chúng tôi góp phần kết nối doanh nghiệp Nhật Bản với thị trường Việt Nam. PKS HOLDINGS sẽ tiếp tục hỗ trợ các doanh nghiệp Nhật Bản phát triển hoạt động kinh doanh tại Việt Nam.",
+
+    mapTitle: "Bản đồ vị trí",
+    contactTitle: "Liên hệ với chúng tôi",
+    address: "Địa chỉ: 2C12 Trường Sa, Thạnh Mỹ Tây, TP. Hồ Chí Minh, Việt Nam",
+    person: "Người phụ trách: Tadashi Shimaguchi",
+
+    namePlaceholder: "Họ và tên",
+    emailPlaceholder: "Địa chỉ email",
+    messagePlaceholder: "Nội dung liên hệ",
+    submit: "Gửi"
+  }
+
+};
+
+function setLang(lang) {
+
+  const selected = translations[lang];
+
+  if (!selected) return;
+
+  document.documentElement.lang =
+    lang === "jp" ? "ja" : lang === "vn" ? "vi" : "en";
+
+  document.querySelectorAll("[data-i18n]").forEach(element => {
+
+    const key = element.getAttribute("data-i18n");
+
+    if (selected[key]) {
+      element.textContent = selected[key];
+    }
+
+  });
+
+  document.getElementById("contact-name").placeholder =
+    selected.namePlaceholder;
+
+  document.getElementById("contact-email").placeholder =
+    selected.emailPlaceholder;
+
+  document.getElementById("contact-message").placeholder =
+    selected.messagePlaceholder;
+
+  document.getElementById("contact-submit").textContent =
+    selected.submit;
+
+  ["jp", "en", "vn"].forEach(code => {
+    document.getElementById("btn-" + code)
+      .classList.toggle("active-language", code === lang);
+  });
+
+}
+
+</script>
+
 </body>
 </html>
